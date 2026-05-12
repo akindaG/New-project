@@ -1002,10 +1002,10 @@ function PricingSection() {
             <h3 className="mt-7 text-4xl font-extrabold text-ink">MeasureMate</h3>
             <div className="mt-8 flex flex-wrap items-end gap-4">
               <span className="text-6xl font-extrabold tracking-tight text-ink sm:text-7xl">
-                Rs. 2,990
+                Rs. 599
               </span>
               <span className="pb-3 text-xl text-ink/45 line-through">
-                Rs. 3,990
+                Rs. 999
               </span>
             </div>
             <p className="mt-4 text-lg text-ink/65">
