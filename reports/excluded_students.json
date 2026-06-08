@@ -1,0 +1,827 @@
+[
+  {
+    "student_id": "21UG0143",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "21UG0817",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "21UG0822",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "21UG0887",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "21UG0890",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "21UG1135",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "21UG1313",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0024",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0067",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0076",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0126",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0259",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0263",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0330",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0380",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0412",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0544",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0546",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0628",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0638",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0641",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0666",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0672",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0716",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0764",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0783",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0801",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0825",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0844",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0885",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0927",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG1-0932",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0001",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0002",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0004",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: non-GPA status PENDING/ABSENT; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0011",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0016",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0018",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0032",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0039",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0047",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0048",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0074",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0076",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0077",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0087",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0095",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0119",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0120",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0122",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0171",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0172",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0174",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0177",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0187",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0196",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0210",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0227",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0232",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0241",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0244",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0249",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0250",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0251",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0256",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0258",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0263",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0268",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0270",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0563",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0569",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0571",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0573",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0574",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0575",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0577",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0578",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0588",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "22UG2-0590",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: missing grade; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "22UG2-0593",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0028",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0035",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0054",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0057",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0072",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: non-GPA status PENDING/ABSENT; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "23UG1-0073",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0075",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "23UG1-0085",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0086",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "23UG1-0118",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0119",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "23UG1-0120",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0125",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "23UG1-0136",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0021",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0042",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0047",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0054",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0056",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0067",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0090",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0104",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0122",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0130",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0132",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: invalid status ICA; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0138",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0140",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0153",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0154",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0159",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-23-02-0167",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0262",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0335",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: missing grade; Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: non-GPA status PENDING"
+  },
+  {
+    "student_id": "CIT-23-02-0343",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: missing grade; Information Security: missing grade; Probability & Statistics: missing grade; Cloud Computing Fundamentals: missing grade"
+  },
+  {
+    "student_id": "CIT-24-01-0006",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0010",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0028",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0030",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0067",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0072",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status IEE"
+  },
+  {
+    "student_id": "CIT-24-01-0088",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0090",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0117",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0122",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0124",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0125",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0186",
+    "student_name": "",
+    "exclusion_reasons": "Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status IEE"
+  },
+  {
+    "student_id": "CIT-24-01-0213",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0227",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status IEE"
+  },
+  {
+    "student_id": "CIT-24-01-0240",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0245",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0247",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0275",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0279",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0285",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0297",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Cloud Computing Fundamentals: invalid status IEE"
+  },
+  {
+    "student_id": "CIT-24-01-0298",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0301",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0302",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0317",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0322",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0341",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0348",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0361",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0363",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0369",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0396",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0404",
+    "student_name": "",
+    "exclusion_reasons": "Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0408",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0422",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0435",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status IEE"
+  },
+  {
+    "student_id": "CIT-24-01-0444",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0458",
+    "student_name": "",
+    "exclusion_reasons": "Information Security: non-GPA status PENDING/ABSENT"
+  },
+  {
+    "student_id": "CIT-24-01-0460",
+    "student_name": "",
+    "exclusion_reasons": "Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0471",
+    "student_name": "",
+    "exclusion_reasons": "Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0477",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0495",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0508",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0528",
+    "student_name": "",
+    "exclusion_reasons": "Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0563",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0565",
+    "student_name": "",
+    "exclusion_reasons": "Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0577",
+    "student_name": "",
+    "exclusion_reasons": "Human Factors in Computer Systems: non-GPA status PENDING/ABSENT; Project Management: non-GPA status PENDING/ABSENT; Information Security: non-GPA status PENDING/ABSENT; Probability & Statistics: non-GPA status -AB-; Cloud Computing Fundamentals: invalid status -"
+  },
+  {
+    "student_id": "CIT-24-01-0587",
+    "student_name": "",
+    "exclusion_reasons": "Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0589",
+    "student_name": "",
+    "exclusion_reasons": "Probability & Statistics: non-GPA status -AB-"
+  },
+  {
+    "student_id": "CIT-24-01-0605",
+    "student_name": "",
+    "exclusion_reasons": "Project Management: non-GPA status PENDING/ABSENT"
+  }
+]

@@ -1,0 +1,156 @@
+{
+  "eligible_students": 137,
+  "excluded_students": 165,
+  "gpa_stats": {
+    "mean": "3.000",
+    "median": "3.080",
+    "max": "3.940",
+    "min": "1.060"
+  },
+  "top_10_gpa_students": [
+    {
+      "rank": 1,
+      "student_id": "CIT-24-01-0014",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A+",
+      "Cloud Computing Fundamentals grade": "A-",
+      "semester_gpa": "3.940"
+    },
+    {
+      "rank": 1,
+      "student_id": "CIT-24-01-0118",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A",
+      "Cloud Computing Fundamentals grade": "A-",
+      "semester_gpa": "3.940"
+    },
+    {
+      "rank": 3,
+      "student_id": "CIT-24-01-0258",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A+",
+      "Cloud Computing Fundamentals grade": "B+",
+      "semester_gpa": "3.860"
+    },
+    {
+      "rank": 3,
+      "student_id": "CIT-24-01-0541",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A+",
+      "Cloud Computing Fundamentals grade": "B+",
+      "semester_gpa": "3.860"
+    },
+    {
+      "rank": 5,
+      "student_id": "CIT-24-01-0020",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A-",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A",
+      "Cloud Computing Fundamentals grade": "B+",
+      "semester_gpa": "3.800"
+    },
+    {
+      "rank": 5,
+      "student_id": "CIT-24-01-0073",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A",
+      "Cloud Computing Fundamentals grade": "B",
+      "semester_gpa": "3.800"
+    },
+    {
+      "rank": 5,
+      "student_id": "CIT-24-01-0478",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "B",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A",
+      "Cloud Computing Fundamentals grade": "A",
+      "semester_gpa": "3.800"
+    },
+    {
+      "rank": 5,
+      "student_id": "CIT-24-01-0529",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A-",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A+",
+      "Cloud Computing Fundamentals grade": "B+",
+      "semester_gpa": "3.800"
+    },
+    {
+      "rank": 5,
+      "student_id": "CIT-24-01-0573",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "B",
+      "Project Management grade": "A",
+      "Information Security grade": "A+",
+      "Probability & Statistics grade": "A+",
+      "Cloud Computing Fundamentals grade": "A",
+      "semester_gpa": "3.800"
+    },
+    {
+      "rank": 10,
+      "student_id": "CIT-24-01-0251",
+      "student_name": "",
+      "Human Factors in Computer Systems grade": "A-",
+      "Project Management grade": "A",
+      "Information Security grade": "A",
+      "Probability & Statistics grade": "A+",
+      "Cloud Computing Fundamentals grade": "B",
+      "semester_gpa": "3.740"
+    }
+  ],
+  "gpa_distribution": [
+    {
+      "bucket": "4.00",
+      "student_count": 0
+    },
+    {
+      "bucket": "3.70-3.99",
+      "student_count": 15
+    },
+    {
+      "bucket": "3.30-3.69",
+      "student_count": 37
+    },
+    {
+      "bucket": "3.00-3.29",
+      "student_count": 24
+    },
+    {
+      "bucket": "2.70-2.99",
+      "student_count": 20
+    },
+    {
+      "bucket": "2.00-2.69",
+      "student_count": 32
+    },
+    {
+      "bucket": "1.00-1.99",
+      "student_count": 9
+    },
+    {
+      "bucket": "0.00-0.99",
+      "student_count": 0
+    }
+  ]
+}
